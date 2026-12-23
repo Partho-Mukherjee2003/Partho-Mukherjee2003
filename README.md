@@ -25,7 +25,30 @@ I am a **Computer Science & Engineering undergraduate at ISTT, Dhaka**, focused 
 - 🤝 Open to internships, collaboration, and entry-level software opportunities
 - 📍 Dhaka Cantonment, Bangladesh
 
-## 🚀 Featured Project — WedPlan
+## ♻️ Featured Project — RenewRoute
+
+<div align="center">
+  <h3>♻️ RenewRoute — Smart Waste Collection & Recycling</h3>
+  <p><b>A full-stack platform that connects Dhaka residents with waste collection operators and recycling workflows.</b></p>
+  <a href="https://my-renew-route-app.vercel.app/"><img src="https://img.shields.io/badge/Live_App-Visit_RenewRoute-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="RenewRoute live app" /></a>
+  <a href="https://github.com/Partho-Mukherjee2003/my-renew-route-app"><img src="https://img.shields.io/badge/Client-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="RenewRoute client repository" /></a>
+  <a href="https://github.com/Partho-Mukherjee2003/my-renew-route-server"><img src="https://img.shields.io/badge/Server-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="RenewRoute server repository" /></a>
+  <a href="https://my-renew-route-server.vercel.app/"><img src="https://img.shields.io/badge/API-Live-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="RenewRoute live API" /></a>
+</div>
+
+RenewRoute supports a complete pickup journey: customers request collection, admins approve and assign requests, and operators schedule pickups, collect and weigh materials, and record recycling. Customers pay based on the actual collected weight.
+
+| Area | Implementation |
+| --- | --- |
+| Role-based workflows | Dedicated customer, operator, and admin actions with ownership checks |
+| Collection & pricing | Fees calculated server-side from collected weights and snapshotted rates |
+| Payments | SSLCommerz sandbox checkout with server-side verification and duplicate-payment protection |
+| Operations & analytics | Recycling records and MongoDB aggregation-based analytics |
+| AI assistance | Gemini-powered assistant |
+
+**Core technologies:** `Next.js` · `TypeScript` · `Tailwind CSS` · `DaisyUI` · `Better Auth` · `Google OAuth` · `Node.js` · `Express.js` · `MongoDB` · `SSLCommerz` · `Gemini AI` · `Recharts` · `Motion` · `Vercel`
+
+## 💍 Featured Project — WedPlan
 
 <div align="center">
   <h3>💍 WedPlan — Wedding Planning Platform</h3>
@@ -52,6 +75,7 @@ WedPlan lets customers discover and book wedding services, vendors manage servic
 
 | Project | Description | Links |
 | --- | --- | --- |
+| **RenewRoute** | Smart waste collection and recycling platform with customer, operator, and admin workflows, weight-based pricing, verified payments, and AI assistance. | [Live App](https://my-renew-route-app.vercel.app/) · [Client](https://github.com/Partho-Mukherjee2003/my-renew-route-app) · [Server](https://github.com/Partho-Mukherjee2003/my-renew-route-server) · [API](https://my-renew-route-server.vercel.app/) |
 | **WedPlan** | Role-based wedding-service marketplace with customer, vendor, and admin dashboards, Stripe payments, and secure backend workflows. | [Live](https://wedplan-client-app.vercel.app) · [Client](https://github.com/Partho-Mukherjee2003/wedPlan-client-app) · [Server](https://github.com/Partho-Mukherjee2003/wedplan-server-app) |
 | **Pizza Dot** | Full-stack pizza delivery app with a custom pizza builder, Razorpay checkout, live order tracking, admin inventory management, and low-stock email alerts. | [Live](https://pizzadot-client.vercel.app) · [Repository](https://github.com/Partho-Mukherjee2003/OIBSIP) |
 | **HireLoop** | Recruitment platform for job seekers and recruiters with role-based dashboards and full-stack workflows. | [Client](https://github.com/Partho-Mukherjee2003/hireloop-client) · [Server](https://github.com/Partho-Mukherjee2003/hireloop-server) |
@@ -86,9 +110,13 @@ WedPlan lets customers discover and book wedding services, vendors manage servic
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Better Auth](https://img.shields.io/badge/Better_Auth-111827?style=flat-square&logo=auth0&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![SSLCommerz](https://img.shields.io/badge/SSLCommerz-16A34A?style=flat-square)
 
 ### Tools & Platforms
 
+![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
+![Motion](https://img.shields.io/badge/Motion-000000?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
